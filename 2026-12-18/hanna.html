@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fastmind Hanna Signals, 18.12.2026</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --color-bg: #F1F3F5; --color-surface: #FFFFFF; --color-text: #1B1F24; --color-muted: #4B5563;
+  --color-border: #CBD5E1; --color-heading: #2f52c9; --color-divider: #2f52c9;
+  --color-card-accent: #d9711a; --color-card-accent-soft: #fdf1ec; --color-missing: #6B7280; --color-focus: #005FCC;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    --color-bg: #111827; --color-surface: #1F2937; --color-text: #F3F4F6; --color-muted: #D1D5DB;
+    --color-border: #64748B; --color-heading: #ff9b55; --color-divider: #4da3ff;
+    --color-card-accent: #4da3ff; --color-card-accent-soft: rgba(77, 163, 255, 0.14); --color-missing: #9CA3AF; --color-focus: #93c5fd;
+  }
+}
+html[data-theme="light"] {
+  color-scheme: light;
+  --color-bg: #F1F3F5; --color-surface: #FFFFFF; --color-text: #1B1F24; --color-muted: #4B5563;
+  --color-border: #CBD5E1; --color-heading: #2f52c9; --color-divider: #2f52c9;
+  --color-card-accent: #d9711a; --color-card-accent-soft: #fdf1ec; --color-missing: #6B7280; --color-focus: #005FCC;
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --color-bg: #111827; --color-surface: #1F2937; --color-text: #F3F4F6; --color-muted: #D1D5DB;
+  --color-border: #64748B; --color-heading: #ff9b55; --color-divider: #4da3ff;
+  --color-card-accent: #4da3ff; --color-card-accent-soft: rgba(77, 163, 255, 0.14); --color-missing: #9CA3AF; --color-focus: #93c5fd;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: var(--color-bg); color: var(--color-text); line-height: 1.5; }
+header { padding: 2rem 2rem 1rem; text-align: center; }
+h1, h2, .card-title { color: var(--color-heading); }
+h1 { margin: 0 0 0.4rem; font-size: 1.9rem; letter-spacing: -0.01em; }
+header p.subtitle { margin: 0; color: var(--color-muted); }
+.theme-switcher { display: flex; justify-content: center; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 0; }
+.theme-switcher button { border: 1px solid var(--color-border); border-radius: 999px; padding: 0.4rem 0.9rem; background: var(--color-surface); color: var(--color-text); font-size: 0.85rem; cursor: pointer; }
+.theme-switcher button[aria-pressed="true"] { border-color: var(--color-divider); box-shadow: inset 0 0 0 1px var(--color-divider); color: var(--color-heading); }
+.theme-switcher button:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+main { max-width: 900px; margin: 0 auto; padding: 1.5rem 2rem 3rem; }
+.divider { border: none; border-top: 2px solid var(--color-divider); margin: 0 0 1.5rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 1rem; }
+.card { display: flex; gap: 0.9rem; align-items: flex-start; background: var(--color-surface); border: 1px solid var(--color-border); border-left: 5px solid transparent; border-radius: 10px; padding: 1.1rem 1.25rem; text-decoration: none; color: var(--color-text); transition: box-shadow 0.15s ease, transform 0.15s ease; }
+.card.active { border-left-color: var(--color-card-accent); }
+.card.active:hover, .card.active:focus-visible { box-shadow: 0 4px 16px var(--color-card-accent-soft); transform: translateY(-2px); }
+.card.active:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+.card-bar { flex: none; width: 0.5rem; align-self: stretch; border-radius: 4px; background: var(--color-card-accent); }
+.card.placeholder { cursor: default; opacity: 0.75; }
+.card.placeholder .card-bar { background: var(--color-missing); opacity: 0.4; }
+.card-body { flex: 1; min-width: 0; }
+.card-title { margin: 0 0 0.35rem; font-size: 1.05rem; font-weight: 700; }
+.card p { margin: 0; font-size: 0.88rem; color: var(--color-muted); }
+.tag { display: inline-block; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.04em; padding: 0.15rem 0.55rem; border-radius: 999px; background: var(--color-card-accent-soft); color: var(--color-card-accent); margin-bottom: 0.6rem; font-weight: 700; }
+.card.placeholder .tag { background: transparent; border: 1px dashed var(--color-border); color: var(--color-missing); }
+a.back { display: inline-block; margin-bottom: 1.5rem; color: var(--color-heading); text-decoration: none; font-size: 0.9rem; }
+a.back:hover { text-decoration: underline; }
+section.list h2 { font-size: 1.15rem; margin: 2rem 0 0.75rem; border-bottom: 1px solid var(--color-border); padding-bottom: 0.4rem; }
+.portal { background: var(--color-surface); border: 1px solid var(--color-border); border-left: 4px solid var(--color-card-accent); border-radius: 8px; padding: 1rem 1.25rem; margin-bottom: 0.75rem; }
+.portal a { color: var(--color-heading); font-weight: 600; text-decoration: none; }
+.portal a:hover { text-decoration: underline; }
+.portal p { margin: 0.35rem 0 0; font-size: 0.9rem; color: var(--color-text); }
+.note { font-size: 0.85rem; color: var(--color-muted); background: var(--color-card-accent-soft); border-radius: 8px; padding: 0.75rem 1rem; margin: 1.5rem 0; }
+.note strong { color: var(--color-text); }
+.table-wrap { overflow-x: auto; border: 1px solid var(--color-border); border-radius: 8px; margin-bottom: 1.5rem; }
+table.tracking { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+table.tracking caption { text-align: left; font-size: 0.78rem; color: var(--color-muted); padding: 0.6rem 1rem 0; }
+table.tracking th, table.tracking td { padding: 0.6rem 0.9rem; text-align: left; border-bottom: 1px solid var(--color-border); white-space: nowrap; }
+table.tracking thead th { background: var(--color-card-accent-soft); color: var(--color-heading); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.03em; }
+table.tracking tbody tr:last-child td { border-bottom: none; }
+table.tracking td.num { text-align: right; font-variant-numeric: tabular-nums; }
+table.tracking td.empty { color: var(--color-missing); font-style: italic; }
+table.tracking a { color: var(--color-heading); font-weight: 600; text-decoration: none; }
+table.tracking a:hover { text-decoration: underline; }
+.user-label { font-weight: 400; color: var(--color-muted); font-size: 0.6em; }
+.user-field { display: flex; gap: .5rem; align-items: center; flex-wrap: wrap; margin: .5rem 0; }
+.user-field input { padding: .35rem .5rem; border: 1px solid var(--color-border); border-radius: 6px; background: var(--color-surface); color: var(--color-text); }
+.user-field button { padding: .35rem .75rem; border: 1px solid var(--color-border); border-radius: 6px; background: var(--color-surface); color: var(--color-text); cursor: pointer; }
+details { background: var(--color-surface); border: 1px solid var(--color-border); border-left: 4px solid var(--color-card-accent); border-radius: 8px; padding: 0.6rem 1rem; margin: 0.75rem 0 1rem; font-size: 0.9rem; }
+details summary { cursor: pointer; color: var(--color-heading); font-weight: 600; }
+details summary:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+details[open] summary { margin-bottom: 0.5rem; }
+details .table-wrap { margin-bottom: 0.75rem; }
+footer { text-align: center; color: var(--color-muted); font-size: 0.8rem; padding: 2rem 0 1rem; }
+footer code { background: var(--color-card-accent-soft); padding: 0.1rem 0.35rem; border-radius: 4px; }
+@media print {
+  :root, :root:not([data-theme]), html[data-theme="light"], html[data-theme="dark"] {
+    color-scheme: light;
+    --color-bg: #FFFFFF; --color-surface: #FFFFFF; --color-text: #1B1F24; --color-muted: #4B5563;
+    --color-border: #CBD5E1; --color-heading: #2f52c9; --color-divider: #2f52c9;
+    --color-card-accent: #d9711a; --color-card-accent-soft: #fdf1ec; --color-missing: #6B7280;
+  }
+  .theme-switcher { display: none !important; }
+}
+table.tracking.check th, table.tracking.check td { white-space: normal; vertical-align: top; min-width: 9rem; } a { color: var(--color-heading); overflow-wrap: anywhere; } .portal ul, .note ul { padding-left: 1.1rem; }
+</style>
+</head>
+<body>
+<header>
+<h1>Fastmind Hanna Signals</h1>
+<p class="subtitle">For Jan: signals on robotics, SKTEC fibres for concrete, Beite wastewater technology and textiles.</p>
+<div class="theme-switcher" role="group" aria-label="Display mode">
+<button type="button" data-theme-choice="light" aria-pressed="false">Light mode</button>
+<button type="button" data-theme-choice="dark" aria-pressed="false">Dark mode</button>
+</div>
+</header>
+<main>
+<hr class="divider">
+<div class="note"><ul><li><strong>Market signals:</strong> No new finding in any of the four fields today; known topics are listed below with their current status.</li><li><strong>Regulation:</strong> The first list of harmonised standards for the Machinery Regulation is still not published; the result of the plenary vote on the MDR is not yet confirmed.</li></ul></div>
+<section class="list"><h2>Market signals: Robotics</h2><p>Sources checked, no new finding today.</p><p><strong>Status of known topics</strong></p><ul><li><strong>Machinery Regulation (known since 11.12.):</strong> It replaces the Machinery Directive on 20 January 2027 and adds cybersecurity duties (<a href="https://new.abb.com/news/de/detail/131263/eu-maschinenverordnung-und-cyber-resilience-act-unternehmen-mussen-jetzt-handeln">ABB</a>).</li><li><strong>Chinese manufacturers (known since 17.11.):</strong> Some already meet CE and machinery requirements, others do not (<a href="https://www.gtai.de/de/trade/china/branchen/china-ki-robotik-2002052">GTAI</a>).</li></ul></section>
+<section class="list"><h2>Market signals: SKTEC fibres for concrete</h2><p>Sources checked, no new finding today.</p><ul><li><strong>Checked without finding:</strong> new DIBt approvals for polymer fibres, a code for synthetic fibre concrete, new projects and competitor announcements in Germany, Austria and Switzerland (<a href="https://www.dibt.de/en/construction-products-and-technniques/overview/productgroups/detail/construction-product/floors-and-walls-with-fibre-reinforcement-or-non-metallic-reinforcement">DIBt</a>).</li></ul></section>
+<section class="list"><h2>Market signals: Beite wastewater technology</h2><p>Sources checked, no new finding today.</p><p><strong>Status of known topics</strong></p><ul><li><strong>Cham (known since 28.10.):</strong> The city of Cham tendered lot 2 machinery for its treatment plant, including 6 hyperboloid mixers and 3 aeration systems; the bid deadline ended on 18 November 2026 and works start in 2027 (<a href="https://ted.europa.eu/en/notice/709473-2026/html">TED</a>).</li><li><strong>Funding of the fourth treatment stage (known since 28.10.):</strong> German implementation of the Urban Wastewater Directive stalls because the EU Court of Justice may overturn producer responsibility; no ruling is confirmed (<a href="https://www.zfk.de/wasser-abwasser/abwasser/karl-kommunalabwasserrichtlinie-umweltministerium-eugh-urteil">ZFK</a>).</li></ul></section>
+<section class="list"><h2>Market signals: Textiles (side field)</h2><p>Sources checked, no new finding today.</p></section>
+<section class="list"><h2>Regulation and compliance update</h2><ul><li><strong>CE, Machinery Regulation:</strong> According to Swissmem the first list of harmonised standards is announced for December 2026 and could not be found today; the deadline stays 20 January 2027 (<a href="https://www.swissmem.ch/de/wissen/eu-maschinenverordnung-2023/1230-teile-des-leitfadens-veroeffentlicht-harmonisierte-normen-in-sichtweite.html">Swissmem</a>).</li><li><strong>EU MDR, Council:</strong> The Council set its position on simplification on 8 December 2026; negotiations with Parliament follow in 2027 (<a href="https://www.lovguiden.dk/en/det-offentlige/raadet-for-den-europaeiske-union/2026-12-08-eu-countries-agree-on-simpler-rules-for-medical-devices-and-diagnostics">Council of the EU</a>).</li><li><strong>EU MDR, Parliament:</strong> The committee approved; the plenary vote was planned for 14 to 17 December 2026, a result is not confirmed today (<a href="https://www.raps.org/resource/eu-parliament-s-public-health-committee-approves-mdr-and-ivdr-revisions.html">RAPS</a>).</li><li><strong>Supply Chain Act (LkSG):</strong> No amending decision is known (<a href="https://www.bundestag.de/dokumente/textarchiv/2026/kw03-de-lieferketten-1136308">Bundestag</a>).</li><li><strong>REACH:</strong> no new evidence.</li></ul></section>
+<section class="list"><h2>Business field check</h2><div class="table-wrap"><table class="tracking"><thead><tr><th>Sector</th><th>Market opportunity in DACH</th><th>Market challenge</th><th>Fastmind lever</th></tr></thead><tbody><tr><td style="white-space:normal">Green energy</td><td class="empty">no new evidence</td><td class="empty">no new evidence</td><td class="empty">no new evidence</td></tr><tr><td style="white-space:normal">Emission reduction</td><td style="white-space:normal"><strong>confirmed:</strong> Municipalities renew aeration and mixers (<a href="https://ted.europa.eu/en/notice/709473-2026/html">TED</a>)</td><td style="white-space:normal"><strong>adjusted:</strong> Funding of the fourth stage depends on the EU court case (<a href="https://www.zfk.de/wasser-abwasser/abwasser/karl-kommunalabwasserrichtlinie-umweltministerium-eugh-urteil">ZFK</a>)</td><td class="empty">no new evidence</td></tr><tr><td style="white-space:normal">Fibre innovation</td><td class="empty">no new evidence</td><td class="empty">no new evidence</td><td class="empty">no new evidence</td></tr><tr><td style="white-space:normal">Pipeline systems</td><td class="empty">no new evidence</td><td class="empty">no new evidence</td><td class="empty">no new evidence</td></tr><tr><td style="white-space:normal">Maritime technologies</td><td class="empty">no new evidence</td><td class="empty">no new evidence</td><td class="empty">no new evidence</td></tr><tr><td style="white-space:normal">Medical devices</td><td class="empty">no new evidence</td><td class="empty">no new evidence</td><td class="empty">no new evidence</td></tr></tbody></table></div></section>
+<section class="list"><h2>Customer approach ideas</h2><ul><li><strong>&quot;Conformity before 20 January 2027&quot;:</strong> Offer Chinese manufacturers and German importers proof based on the regulation while the standards list is missing.</li><li><strong>&quot;Supplier to the bidder&quot;:</strong> Offer bidders in running treatment plant tenders such as Cham a make with its proofs before awards are made.</li><li><strong>&quot;Funding and financing&quot;:</strong> Explain the open financing question to municipalities planning the fourth treatment stage and show aeration efficiency as the lever.</li></ul></section>
+<section class="list"><h2>Strategic question</h2><ul><li><strong>Approval:</strong> It is efficient to prove the Machinery Regulation requirements, including cybersecurity duties, directly before 20 January 2027 (<a href="https://new.abb.com/news/de/detail/131263/eu-maschinenverordnung-und-cyber-resilience-act-unternehmen-mussen-jetzt-handeln">ABB</a>), because the standards list is still missing (<a href="https://www.swissmem.ch/de/wissen/eu-maschinenverordnung-2023/1230-teile-des-leitfadens-veroeffentlicht-harmonisierte-normen-in-sichtweite.html">Swissmem</a>).</li><li><strong>Economics:</strong> Because some Chinese manufacturers already meet CE requirements and others do not (<a href="https://www.gtai.de/de/trade/china/branchen/china-ki-robotik-2002052">GTAI</a>), a pre-check per manufacturer pays off before the first offer.</li></ul></section>
+<section class="list"><h2>Recommendations to Jan</h2><ul><li><strong>Recommendation:</strong> check the result of the plenary vote on the MDR in the Parliament's legislative observatory, because it changes the effort for Chinese medical device makers.</li><li><strong>Recommendation:</strong> follow the first standards list for the Machinery Regulation until 20 January 2027, because only it creates presumption of conformity for new declarations.</li><li><strong>Recommendation:</strong> watch the award in Cham, because the winner chooses makes for mixers and aerators and becomes a contact for supply.</li></ul></section>
+<section class="list"><h2>Sources read</h2><ul><li>new.abb.com, swissmem.ch, gtai.de</li><li>raps.org, lovguiden.dk, bundestag.de</li><li>ted.europa.eu, zfk.de, dibt.de</li></ul></section>
+</main>
+<footer>Fastmind Hanna Signals · As of 18.12.2026</footer>
+<script>
+(() => {
+  const root = document.documentElement;
+  const buttons = [...document.querySelectorAll('[data-theme-choice]')];
+  const systemPreference = window.matchMedia('(prefers-color-scheme: dark)');
+  let userChoice = null;
+  const updateButtons = () => {
+    buttons.forEach((button) => {
+      button.setAttribute('aria-pressed', String(userChoice !== null && button.dataset.themeChoice === userChoice));
+    });
+  };
+  const applyUserChoice = (theme) => { userChoice = theme; root.dataset.theme = theme; updateButtons(); };
+  buttons.forEach((button) => { button.addEventListener('click', () => applyUserChoice(button.dataset.themeChoice)); });
+  systemPreference.addEventListener('change', () => { if (userChoice === null) root.removeAttribute('data-theme'); });
+  root.removeAttribute('data-theme');
+  updateButtons();
+})();
+</script>
+</body>
+</html>
